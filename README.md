@@ -8,11 +8,11 @@ This tool prepares Ancient Greek text (Polytonic) for modern Text-to-Speech engi
 
 ## ✨ Features
 
-  * ✅ **Accent Preservation:** Converts ancient polytonic accents into the modern *tonos* so the robot uses the correct intonation.
-  * ✅ **Erasmian Vowels:** `η` → `ε` (reads as "e", not "i"), breaks diphthongs (`αι` → `άϊ`).
-  * ✅ **Classical Consonants:** `β` → `μπ` (sound [b]), `ζ` → `τζ` (sound [dz]).
-  * ✅ **Rough Breathing:** Simulates the "h" sound (Rough breathing) using `χ` (e.g., `ha`, `he`).
-  * ✅ **Two Modes:** Stable (Core) and Experimental (Hard Gamma).
+* ✅ **Accent Preservation:** Converts ancient polytonic accents into the modern *tonos* so the robot uses the correct intonation.
+* ✅ **Erasmian Vowels:** `η` → `ε` (reads as "e", not "i"), breaks diphthongs (`αι` → `άϊ`).
+* ✅ **Classical Consonants:** `β` → `μπ` (sound [b]), `ζ` → `τζ` (sound [dz]).
+* ✅ **Rough Breathing:** Simulates the "h" sound (Rough breathing) using `χ` (e.g., `ha`, `he`).
+* ✅ **Two Modes:** Stable (Core) and Experimental (Hard Gamma).
 
 -----
 
@@ -33,9 +33,9 @@ python3 --version
 
 Create a folder and place these 3 files inside:
 
-1.  `ancient_to_tts.py` (The converter script)
-2.  `rules_core.json` (Standard rules)
-3.  `rules_hardcore.json` (Rules with "Hard Gamma")
+1. `ancient_to_tts.py` (The converter script)
+2. `rules_core.json` (Standard rules)
+3. `rules_hardcore.json` (Rules with "Hard Gamma")
 
 -----
 
@@ -106,11 +106,11 @@ You can tweak the logic by editing the `.json` files.
 
 **Priorities (Important to respect):**
 
-  * **10:** Special words & exceptions (`βιῇ` → `μπιέ`).
-  * **15:** Hard Gamma (only in Hardcore).
-  * **20-21:** Diphthongs (`αι`, `ευ`, `αυ`).
-  * **30:** Consonants (`β`, `ζ`).
-  * **40+:** Vowels (`η` → `ε`).
+* **10:** Special words & exceptions (`βιῇ` → `μπιέ`).
+* **15:** Hard Gamma (only in Hardcore).
+* **20-21:** Diphthongs (`αι`, `ευ`, `αυ`).
+* **30:** Consonants (`β`, `ζ`).
+* **40+:** Vowels (`η` → `ε`).
 
 -----
 
@@ -137,6 +137,3 @@ A: This is a necessary compromise. Modern Greek engines cannot pronounce the [y]
 **Q: The text looks weird (`χε`, `μπ`).**
 A: It's supposed to\! This text is not for human reading; it is a "phonetic score" for the robot.
 
------
-
-*(c) 2025 Ancient Greek TTS Project*
