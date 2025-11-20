@@ -1,0 +1,162 @@
+{
+  "version": "1.1",
+  "description": "Ancient Greek → Modern Greek TTS (With Accents support)",
+  "rules": [
+    {
+      "name": "special_biei_accent",
+      "priority": 10,
+      "pattern": "βιήι",
+      "replacement": "μπιέ"
+    },
+    {
+      "name": "special_biei",
+      "priority": 10,
+      "pattern": "βιηι",
+      "replacement": "μπιε"
+    },
+    {
+      "name": "special_bion_accent",
+      "priority": 10,
+      "pattern": "βιών",
+      "replacement": "μπιόν"
+    },
+    {
+      "name": "special_bion",
+      "priority": 10,
+      "pattern": "βιων",
+      "replacement": "μπιον"
+    },
+    {
+      "name": "diphthong_au_accent",
+      "priority": 20,
+      "pattern": "αύ",
+      "replacement": "αού"
+    },
+    {
+      "name": "diphthong_au",
+      "priority": 20,
+      "pattern": "αυ",
+      "replacement": "αου"
+    },
+    {
+      "name": "diphthong_eu_accent",
+      "priority": 20,
+      "pattern": "εύ",
+      "replacement": "εού"
+    },
+    {
+      "name": "diphthong_eu",
+      "priority": 20,
+      "pattern": "ευ",
+      "replacement": "εου"
+    },
+    {
+      "name": "diphthong_eta_u_accent",
+      "priority": 20,
+      "pattern": "ηύ",
+      "replacement": "εού"
+    },
+    {
+      "name": "diphthong_eta_u",
+      "priority": 20,
+      "pattern": "ηυ",
+      "replacement": "εου"
+    },
+    {
+      "name": "diphthong_ai_accent",
+      "priority": 21,
+      "pattern": "αί",
+      "replacement": "άϊ"
+    },
+    {
+      "name": "diphthong_ai",
+      "priority": 21,
+      "pattern": "αι",
+      "replacement": "αϊ"
+    },
+    {
+      "name": "diphthong_ei_accent",
+      "priority": 21,
+      "pattern": "εί",
+      "replacement": "έϊ"
+    },
+    {
+      "name": "diphthong_ei",
+      "priority": 21,
+      "pattern": "ει",
+      "replacement": "εϊ"
+    },
+    {
+      "name": "diphthong_oi_accent",
+      "priority": 21,
+      "pattern": "οί",
+      "replacement": "όϊ"
+    },
+    {
+      "name": "diphthong_oi",
+      "priority": 21,
+      "pattern": "οι",
+      "replacement": "οϊ"
+    },
+    {
+      "name": "diphthong_yi_accent",
+      "priority": 21,
+      "pattern": "υί",
+      "replacement": "υΐ"
+    },
+    {
+      "name": "diphthong_yi",
+      "priority": 21,
+      "pattern": "υι",
+      "replacement": "υϊ"
+    },
+    {
+      "name": "diphthong_eta_i_accent",
+      "priority": 21,
+      "pattern": "ήι",
+      "replacement": "έϊ"
+    },
+    {
+      "name": "diphthong_eta_i",
+      "priority": 21,
+      "pattern": "ηι",
+      "replacement": "ηϊ"
+    },
+    {
+      "name": "diphthong_omega_i_accent",
+      "priority": 21,
+      "pattern": "ώι",
+      "replacement": "ώϊ"
+    },
+    {
+      "name": "diphthong_omega_i",
+      "priority": 21,
+      "pattern": "ωι",
+      "replacement": "ωϊ"
+    },
+    {
+      "name": "consonant_beta",
+      "priority": 30,
+      "pattern": "β",
+      "replacement": "μπ"
+    },
+    {
+      "name": "consonant_zeta",
+      "priority": 30,
+      "pattern": "ζ",
+      "replacement": "τζ"
+    },
+    {
+      "name": "vowel_eta_tonos_to_epsilon_tonos",
+      "priority": 40,
+      "pattern": "ή",
+      "replacement": "έ"
+    },
+    {
+      "name": "vowel_eta_to_epsilon",
+      "priority": 41,
+      "pattern": "η",
+      "replacement": "ε"
+    }
+  ]
+}
