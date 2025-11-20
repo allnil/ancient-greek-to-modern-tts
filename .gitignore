@@ -214,3 +214,7 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Project-specific input/output files
+input.txt
+output.txt
