@@ -1,7 +1,25 @@
 {
-  "version": "1.1",
-  "description": "Ancient Greek → Modern Greek TTS (With Accents support)",
+  "version": "1.2",
+  "description": "Ancient Greek → Modern Greek TTS (With Accents + Diaeresis support)",
   "rules": [
+    {
+      "name": "punct_greek_question_mark",
+      "priority": 1,
+      "pattern": ";",
+      "replacement": "?"
+    },
+    {
+      "name": "punct_ano_teleia",
+      "priority": 1,
+      "pattern": "·",
+      "replacement": "."
+    },
+    {
+      "name": "punct_middle_dot",
+      "priority": 1,
+      "pattern": "·",
+      "replacement": "."
+    },
     {
       "name": "special_biei_accent",
       "priority": 10,
@@ -147,6 +165,12 @@
       "replacement": "τζ"
     },
     {
+      "name": "consonant_delta",
+      "priority": 30,
+      "pattern": "δ",
+      "replacement": "ντ"
+    },
+    {
       "name": "vowel_eta_tonos_to_epsilon_tonos",
       "priority": 40,
       "pattern": "ή",
@@ -157,6 +181,30 @@
       "priority": 41,
       "pattern": "η",
       "replacement": "ε"
+    },
+    {
+      "name": "gamma_hard_before_e",
+      "priority": 45,
+      "pattern": "γε",
+      "replacement": "γκε"
+    },
+    {
+      "name": "gamma_hard_before_e_tonos",
+      "priority": 45,
+      "pattern": "γέ",
+      "replacement": "γκέ"
+    },
+    {
+      "name": "gamma_hard_before_i",
+      "priority": 45,
+      "pattern": "γι",
+      "replacement": "γκι"
+    },
+    {
+      "name": "gamma_hard_before_i_tonos",
+      "priority": 45,
+      "pattern": "γί",
+      "replacement": "γκί"
     }
   ]
 }

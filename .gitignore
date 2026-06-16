@@ -218,3 +218,5 @@ Thumbs.db
 # Project-specific input/output files
 input.txt
 output.txt
+in.txt
+out.txt
